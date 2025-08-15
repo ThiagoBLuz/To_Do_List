@@ -1,0 +1,119 @@
+/* Importa a fonte Quicksand */
+@import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600&display=swap');
+
+body {
+    font-family: 'Quicksand', sans-serif;
+    margin: 0;
+    padding: 0;
+    background: #e6f0ff;
+    color: #1a1a1a;
+}
+
+/* Cabeçalho */
+header {
+    background: linear-gradient(90deg, #4a90e2, #007BFF);
+    color: white;
+    padding: 1.5rem;
+    text-align: center;
+    font-size: 1.8rem;
+    font-weight: 600;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    border-bottom-left-radius: 15px;
+    border-bottom-right-radius: 15px;
+}
+
+/* Conteúdo principal */
+main {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    padding: 2rem;
+    flex-wrap: wrap;
+}
+
+/* Seções */
+section {
+    background: white;
+    padding: 2rem;
+    margin: 0.5rem;
+    border-radius: 15px;
+    width: 360px;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+section:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.12);
+}
+
+/* Inputs e selects */
+input, select {
+    font-family: 'Quicksand', sans-serif;
+    margin: 0.5rem 0;
+    padding: 0.6rem 0.8rem;
+    width: 100%;
+    box-sizing: border-box;
+    border-radius: 10px;
+    border: 1px solid #cce0ff;
+    font-size: 1rem;
+    transition: all 0.3s;
+}
+
+input:focus, select:focus {
+    outline: none;
+    border-color: #4a90e2;
+    box-shadow: 0 0 8px rgba(74,144,226,0.3);
+}
+
+/* Botões */
+button {
+    font-family: 'Quicksand', sans-serif;
+    cursor: pointer;
+    background: linear-gradient(90deg, #4a90e2, #007BFF);
+    color: white;
+    border: none;
+    border-radius: 12px;
+    padding: 0.65rem;
+    font-weight: 600;
+    font-size: 1rem;
+    transition: all 0.3s;
+}
+
+button:hover {
+    background: linear-gradient(90deg, #005ecb, #004a9f);
+    transform: translateY(-2px);
+}
+
+button:active {
+    transform: translateY(0);
+}
+
+/* Lista de tarefas */
+ul {
+    font-family: 'Quicksand', sans-serif;
+    list-style: none;
+    padding: 0;
+}
+
+li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.7rem 1rem;
+    border-bottom: 1px solid #ddd;
+    border-radius: 8px;
+    transition: background 0.2s;
+}
+
+li:hover {
+    background: #f0f8ff;
+}
+
+/* Itens concluídos */
+li.concluida {
+    font-family: 'Quicksand', sans-serif;
+    text-decoration: line-through;
+    color: #999;
+    background: #e6f2ff;
+}

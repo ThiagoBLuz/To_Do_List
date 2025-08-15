@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lista de Tarefas</title>
+    <link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+    <header>
+        <h1>Lista de Tarefas</h1>
+    </header>
+
+    <main>
+        <section id="projetos">
+            <h2>Projetos</h2>
+            <input type="text" id="nomeProjeto" placeholder="Novo projeto">
+            <button id="adicionarProjeto">Adicionar Projeto</button>
+            <ul id="listaProjetos"></ul>
+        </section>
+
+        <section id="tarefas">
+            <h2>Tarefas</h2>
+            <div id="filtros">
+                <select id="filtroStatus">
+                    <option value="todas">Todas</option>
+                    <option value="pendentes">Pendentes</option>
+                    <option value="concluidas">Concluídas</option>
+                </select>
+
+                <select id="filtroPrioridade">
+                    <option value="todas">Todas Prioridades</option>
+                    <option value="alta">Alta</option>
+                    <option value="media">Média</option>
+                    <option value="baixa">Baixa</option>
+                </select>
+            </div>
+
+            <input type="text" id="tituloTarefa" placeholder="Título">
+            <input type="text" id="descricaoTarefa" placeholder="Descrição">
+            <input type="date" id="dataTarefa">
+            <select id="prioridadeTarefa">
+                <option value="alta">Alta</option>
+                <option value="media">Média</option>
+                <option value="baixa">Baixa</option>
+            </select>
+            <select id="projetoTarefa"></select>
+            <button id="adicionarTarefa">Adicionar Tarefa</button>
+
+            <ul id="listaTarefas"></ul>
+        </section>
+    </main>
+
+    <script src="js/projetos.js"></script>
+    <script src="js/tarefas.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>
